@@ -28,9 +28,9 @@ dependencies = [
 
 [[package]]
 name = "bmsrs-bms-analysis"
-version = "0.0.2"
+version = "0.0.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "41c83834ef2669e95e0b450c410254e3189d8c3b5d4af6d5fc882380c75bae56"
+checksum = "2acb0c2c44c3d1380f53215a9b83bd0092c20ec44ebe39defd2db299a6792ad4"
 dependencies = [
  "bmsrs-bms-syntax",
  "bmsrs-bms-values",
@@ -39,9 +39,9 @@ dependencies = [
 
 [[package]]
 name = "bmsrs-bms-source"
-version = "0.0.2"
+version = "0.0.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "bfc5ea1e3700cfabef9b361cdd4fac1190b126a11cfda58ea47c3b7f1d889566"
+checksum = "bc0f1f4d40045cce8378b66ec376e1836803059b9f63ff9391c594e1cf62fc33"
 dependencies = [
  "encoding_rs",
  "thiserror",
@@ -49,20 +49,21 @@ dependencies = [
 
 [[package]]
 name = "bmsrs-bms-syntax"
-version = "0.0.2"
+version = "0.0.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "26f2c04707fec5ca5a8965254b2c2eda078356ce00982384d0279d76d3b8dfb4"
+checksum = "a066e4c43f42e8288f688f9726c4ef3ad0d9a733bf53dbba85fcdf0b512cf162"
 dependencies = [
  "bmsrs-bms-source",
+ "bmsrs-pipeline",
  "rowan",
  "thiserror",
 ]
 
 [[package]]
 name = "bmsrs-bms-values"
-version = "0.0.2"
+version = "0.0.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "83ae7f85997d5b8f6841cc6070d32715d5fdb3707e692eb8a6f25044f7b16c6a"
+checksum = "2a6b5028f16641030a5b14d537c21cc6a890d8c73669511fdfd8fbaa4661ead4"
 dependencies = [
  "bmsrs-bms-values-derive",
  "bmsrs-pipeline",
@@ -72,9 +73,9 @@ dependencies = [
 
 [[package]]
 name = "bmsrs-bms-values-derive"
-version = "0.0.2"
+version = "0.0.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f57d52bf51083727c432bc2acd94e10450db6536c9214cc722df11ddf9fed858"
+checksum = "01f5dcb01dffeaa85992fe5a6370c4752dda0be08835f17711e5155392728e5d"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -83,9 +84,9 @@ dependencies = [
 
 [[package]]
 name = "bmsrs-pipeline"
-version = "0.0.2"
+version = "0.0.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "25e636361a0f570307413d2dd9d4f1ad11976e4218931c884ba9abc7a9112598"
+checksum = "02764dd45d9014beb2e941d22a74cd677c3bf41621fed32b540a9914723d7519"
 
 [[package]]
 name = "cfg-if"
