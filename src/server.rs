@@ -86,7 +86,7 @@ impl Document {
                 }),
                 code: diagnostic
                     .code()
-                    .map(|code| NumberOrString::String(code.to_owned())),
+                    .map(|code| NumberOrString::String(code.to_string())),
                 source: Some("bms".to_owned()),
                 message: diagnostic.message().to_owned(),
                 ..Diagnostic::default()
